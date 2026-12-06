@@ -30,6 +30,11 @@ migrate_working_dir/
 # OS files
 Thumbs.db
 
+# ML training artifacts (not needed for runtime)
+ml/
+packages/isar_flutter_libs/android/.gradle/
+packages/isar_flutter_libs/android/build/
+
 # IntelliJ related
 *.iml
 *.ipr

@@ -12,6 +12,24 @@
 .swiftpm/
 migrate_working_dir/
 
+# Gradle
+.gradle/
+/android/.gradle/
+/android/build/
+
+# Build outputs
+/build/app/outputs/
+*.apk
+*.apk.sha1
+*.aab
+
+# Local IDE settings
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+
 # IntelliJ related
 *.iml
 *.ipr
